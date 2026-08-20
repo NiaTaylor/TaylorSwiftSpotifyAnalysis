@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_reg_danceability",
+  "source_file": "FinalProjectTaylorSwift.sas",
+  "source_blob_sha": "d8bd6e1931f8263f7d72b6351d142d05e8c1410a",
+  "source_commit": "d808743820299180bd2bba9eeb829dce823730c7",
+  "notes": "Multiple regression of danceability on tempo and valence (PROC REG with /clb), from the original script. Data: same 62-row inline sample. Edits: same PROC IMPORT -> inline DATALINES substitution; also dropped the original script's stray 'id = tempo valence;' line inside PROC REG, which is not valid PROC REG syntax (id) and appears to be a leftover/typo in the source -- the MODEL statement, the actual regression, is preserved as written."
+}

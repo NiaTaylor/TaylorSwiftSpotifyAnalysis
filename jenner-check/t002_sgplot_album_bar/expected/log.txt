@@ -1,0 +1,13 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA taylor
+
+NOTE: Processing inline DATALINES (62 lines)
+
+NOTE: Read 62 rows from DATALINES.
+NOTE: Wrote taylor (62 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=taylor
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg

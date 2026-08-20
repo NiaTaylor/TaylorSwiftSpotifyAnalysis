@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-20T10:33:29Z",
+  "_captured_run_id": "r_1c37dfafc69549fa8f73a122dc8db79b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA taylor",
+    "NOTE: Read 62 rows from DATALINES.",
+    "NOTE: PROC ANOVA data=taylor",
+    "NOTE: PROC ANOVA: 62 observations, 1 effects analyzed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
