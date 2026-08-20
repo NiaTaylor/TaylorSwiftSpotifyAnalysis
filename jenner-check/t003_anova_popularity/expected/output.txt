@@ -1,0 +1,180 @@
+
+                                                       The ANOVA Procedure                                                        
+                                                     Class Level Information                                                      
+
+Class       Levels  Values                                                                                                        
+--------  --------  --------------------------------------------------------------------------------------------------------------
+album            9  1989 Fearless (Taylor's Version) Lover Midnights Red (Taylor's Version) Speak Now evermore folklore reputation
+
+Number of Observations Read        62
+Number of Observations Used        62
+
+Dependent Variable: popularity
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+album                    8       7314.3447        914.2931      22.37     0.0000
+Error                   53       2166.1231         40.8702          .          .
+Corrected Total         61       9480.4677                          .          .
+
+R-Square: 0.7715  Root MSE: 6.3930  Mean: 66.6290
+
+
+Level of          -----------album----------
+album                 N         Mean      Std Dev
+
+1989                  5      53.8000       5.6303
+Fearless (Taylor's Version)      5      69.8000       6.6106
+Lover                 5      80.2000       8.7293
+Midnights            13      73.0769       5.2988
+Red (Taylor's Version)      5      68.8000       4.6043
+Speak Now            14      50.0000       7.9614
+evermore              5      70.4000       5.3198
+folklore              5      75.2000       5.6303
+reputation            5      78.0000       4.3012
+
+
+
+                                                       The ANOVA Procedure                                                        
+                                                     Class Level Information                                                      
+
+Class       Levels  Values                                                                                                        
+--------  --------  --------------------------------------------------------------------------------------------------------------
+album            9  1989 Fearless (Taylor's Version) Lover Midnights Red (Taylor's Version) Speak Now evermore folklore reputation
+
+Number of Observations Read        62
+Number of Observations Used        62
+
+Dependent Variable: popularity
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+album                    8       7314.3447        914.2931      22.37     0.0000
+Error                   53       2166.1231         40.8702          .          .
+Corrected Total         61       9480.4677                          .          .
+
+R-Square: 0.7715  Root MSE: 6.3930  Mean: 66.6290
+
+
+Tukey's Studentized Range (HSD) Test for popularity
+
+Alpha                            0.05
+Error Degrees of Freedom         53
+Error Mean Square                40.870247
+
+Level of          -----------album----------
+album                 N         Mean      Std Dev
+
+1989                  5      53.8000       5.6303
+Fearless (Taylor's Version)      5      69.8000       6.6106
+Lover                 5      80.2000       8.7293
+Midnights            13      73.0769       5.2988
+Red (Taylor's Version)      5      68.8000       4.6043
+Speak Now            14      50.0000       7.9614
+evermore              5      70.4000       5.3198
+folklore              5      75.2000       5.6303
+reputation            5      78.0000       4.3012
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err  Significant
+------------------------------------------------------------
+1989 - Fearless (Taylor's Version)     -16.0000       4.0433          ***
+1989 - Lover             -26.4000       4.0433          ***
+1989 - Midnights         -19.2769       3.3642          ***
+1989 - Red (Taylor's Version)     -15.0000       4.0433          ***
+1989 - Speak Now           3.8000       3.3307             
+1989 - evermore          -16.6000       4.0433          ***
+1989 - folklore          -21.4000       4.0433          ***
+1989 - reputation        -24.2000       4.0433          ***
+Fearless (Taylor's Version) - Lover     -10.4000       4.0433             
+Fearless (Taylor's Version) - Midnights      -3.2769       3.3642             
+Fearless (Taylor's Version) - Red (Taylor's Version)       1.0000       4.0433             
+Fearless (Taylor's Version) - Speak Now      19.8000       3.3307          ***
+Fearless (Taylor's Version) - evermore      -0.6000       4.0433             
+Fearless (Taylor's Version) - folklore      -5.4000       4.0433             
+Fearless (Taylor's Version) - reputation      -8.2000       4.0433             
+Lover - Midnights          7.1231       3.3642             
+Lover - Red (Taylor's Version)      11.4000       4.0433             
+Lover - Speak Now         30.2000       3.3307          ***
+Lover - evermore           9.8000       4.0433             
+Lover - folklore           5.0000       4.0433             
+Lover - reputation         2.2000       4.0433             
+Midnights - Red (Taylor's Version)       4.2769       3.3642             
+Midnights - Speak Now      23.0769       2.4624          ***
+Midnights - evermore       2.6769       3.3642             
+Midnights - folklore      -2.1231       3.3642             
+Midnights - reputation      -4.9231       3.3642             
+Red (Taylor's Version) - Speak Now      18.8000       3.3307          ***
+Red (Taylor's Version) - evermore      -1.6000       4.0433             
+Red (Taylor's Version) - folklore      -6.4000       4.0433             
+Red (Taylor's Version) - reputation      -9.2000       4.0433             
+Speak Now - evermore     -20.4000       3.3307          ***
+Speak Now - folklore     -25.2000       3.3307          ***
+Speak Now - reputation     -28.0000       3.3307          ***
+evermore - folklore       -4.8000       4.0433             
+evermore - reputation      -7.6000       4.0433             
+folklore - reputation      -2.8000       4.0433             
+
+
+T tests (LSD) Fisher's Least Significant Difference for popularity
+
+Alpha                            0.05
+Error Degrees of Freedom         53
+Error Mean Square                40.870247
+
+Level of          -----------album----------
+album                 N         Mean      Std Dev
+
+1989                  5      53.8000       5.6303
+Fearless (Taylor's Version)      5      69.8000       6.6106
+Lover                 5      80.2000       8.7293
+Midnights            13      73.0769       5.2988
+Red (Taylor's Version)      5      68.8000       4.6043
+Speak Now            14      50.0000       7.9614
+evermore              5      70.4000       5.3198
+folklore              5      75.2000       5.6303
+reputation            5      78.0000       4.3012
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err  Significant
+------------------------------------------------------------
+1989 - Fearless (Taylor's Version)     -16.0000       4.0433          ***
+1989 - Lover             -26.4000       4.0433          ***
+1989 - Midnights         -19.2769       3.3642          ***
+1989 - Red (Taylor's Version)     -15.0000       4.0433          ***
+1989 - Speak Now           3.8000       3.3307             
+1989 - evermore          -16.6000       4.0433          ***
+1989 - folklore          -21.4000       4.0433          ***
+1989 - reputation        -24.2000       4.0433          ***
+Fearless (Taylor's Version) - Lover     -10.4000       4.0433          ***
+Fearless (Taylor's Version) - Midnights      -3.2769       3.3642             
+Fearless (Taylor's Version) - Red (Taylor's Version)       1.0000       4.0433             
+Fearless (Taylor's Version) - Speak Now      19.8000       3.3307          ***
+Fearless (Taylor's Version) - evermore      -0.6000       4.0433             
+Fearless (Taylor's Version) - folklore      -5.4000       4.0433             
+Fearless (Taylor's Version) - reputation      -8.2000       4.0433          ***
+Lover - Midnights          7.1231       3.3642          ***
+Lover - Red (Taylor's Version)      11.4000       4.0433          ***
+Lover - Speak Now         30.2000       3.3307          ***
+Lover - evermore           9.8000       4.0433          ***
+Lover - folklore           5.0000       4.0433             
+Lover - reputation         2.2000       4.0433             
+Midnights - Red (Taylor's Version)       4.2769       3.3642             
+Midnights - Speak Now      23.0769       2.4624          ***
+Midnights - evermore       2.6769       3.3642             
+Midnights - folklore      -2.1231       3.3642             
+Midnights - reputation      -4.9231       3.3642             
+Red (Taylor's Version) - Speak Now      18.8000       3.3307          ***
+Red (Taylor's Version) - evermore      -1.6000       4.0433             
+Red (Taylor's Version) - folklore      -6.4000       4.0433             
+Red (Taylor's Version) - reputation      -9.2000       4.0433          ***
+Speak Now - evermore     -20.4000       3.3307          ***
+Speak Now - folklore     -25.2000       3.3307          ***
+Speak Now - reputation     -28.0000       3.3307          ***
+evermore - folklore       -4.8000       4.0433             
+evermore - reputation      -7.6000       4.0433             
+folklore - reputation      -2.8000       4.0433             
+
+

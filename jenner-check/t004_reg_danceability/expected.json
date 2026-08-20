@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-20T10:33:29Z",
+  "_captured_run_id": "r_980d77fdaa3142a1acd358129a84873f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA taylor",
+    "NOTE: Read 62 rows from DATALINES.",
+    "NOTE: PROC REG data=taylor",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

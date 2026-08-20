@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-20T10:33:29Z",
+  "_captured_run_id": "r_06f5a7c58cac450d9a967ad25a949021",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA taylor",
+    "NOTE: Read 62 rows from DATALINES.",
+    "NOTE: Option TITLE changed to Histogram for Tempo.",
+    "NOTE: Option TITLE changed to Histogram for Popularity."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

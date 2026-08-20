@@ -1,0 +1,28 @@
+                              The NPAR1WAY Procedure                               
+                Wilcoxon Scores (Rank Sums) for Variable popularity                
+
+album             N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+---------  --------  -------------  -----------------  ----------------  ----------
+Midnights        13       269.0000           182.0000           20.5900     20.6900
+Speak Now        14       109.0000           196.0000           20.5900      7.7900
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square        17.8616
+DF                      1
+Pr > Chi-Square    <.0001
+P Value            <.0001
+
+  Wilcoxon Two-Sample Test  
+
+Statistic              Value
+------------------  --------
+S                   269.0000
+Expected Under H0   182.0000
+Std Dev Under H0     20.5854
+Z                     4.2263
+Two-Sided Pr > |Z|    <.0001
+P Value               <.0001
+
